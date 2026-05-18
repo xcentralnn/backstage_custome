@@ -1,2 +1,2 @@
 # backstage_custome
-customize plugins and update something on demand ✨
+customize plugins and update something on demand
